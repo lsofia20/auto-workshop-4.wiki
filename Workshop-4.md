@@ -1,3 +1,1 @@
-Alejandro Buelvas Garcia
-Laura Sofia Nuñez
-
+Alejandro Buelvas Garcia, Laura Sofia Nuñez
