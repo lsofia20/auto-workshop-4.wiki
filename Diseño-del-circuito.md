@@ -22,3 +22,25 @@ Como se puede ver en la siguiente tabla, la salida H1 se activa cuando los senso
 # Diseño de los diagramas logicos
 
 Posteriormente, a partir de la tabla de verdad, se empleó la aplicación web [32x8.com](http://32x8.com/var3.html) para realizar y simplificar el diagrama lógico de cada salida utilizando el método de mapas de Karnaugh. De este modo, a partir de dichos diagramas lógicos obtenidos, se elaboraron los diagramas Ladder correspondientes.
+
+Es importante señalar que, en la mayoría de los casos, cada salida se encontraba vinculada únicamente a una combinación de las entradas. Como resultado, muchos de estos diagramas podrían reducirse al uso exclusivo de compuertas AND. Con el fin de simplificar el número de componentes, se optó por emplear compuertas AND de tres entradas.
+
+## Salida H1
+Para el diagrama lógico de la salida H1, solo se necesita que los sensores B2 y B3 emitan una señal. Por lo tanto, el diagrama lógico se simplifica de la siguiente manera:
+
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h1.png" alt="Diagrama lógico de la salida H1" width="100"/>
+</p>
+
+A continuación, dado que en el lenguaje Ladder las compuertas AND se representan como contactos en serie, el diagrama de esta salida en Ladder se presenta de la siguiente manera:
+
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h1.png" alt="Diagrama ladder de la salida H1" width="100"/>
+</p>
+
+
+## Salida H3
+
+## Salida H4 
+
+## Salida H5
