@@ -82,14 +82,14 @@ Teniendo en cuenta lo anterior, todos los contactos se deben poner del tipo norm
 
 ## Salida H5
 
-Contrario al caso a
+Finalmente, debido a que la salida H5 es la que requeria multiples casos para generarse, se decidio 
 
 <p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h3.png" alt="Diagrama lógico de la salida H3" width="200"/>
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h5.png" alt="Diagrama lógico de la salida H5" width="200"/>
 </p>
 
 En este caso, solo se requiere conectar los contactos del tipo normalmente cerrados en serie.
 
 <p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h3.png" alt="Diagrama ladder de la salida H3" width="200"/>
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h5.png" alt="Diagrama ladder de la salida H5" width="200"/>
 </p>
