@@ -16,11 +16,10 @@ Las siguientes imágenes ilustran el Arduino Uno después de haber cargado exito
   <img src="https://github.com/lsofia20/auto-workshop-4/blob/235c66068e353b0398e39be85f94b1a1dbe3ef3b/media/arduino/arduino.jpg" alt="Imagen del Arduino Uno conectado a OpenPLC" width="500"/>
 </p>
 
-En la primera imagen, se puede apreciar que el LED rojo, identificado como la alerta H4, se enciende cuando ninguno de los botones simuladores de sensores está presionado, lo cual indica que el tanque se encuentra vacío.
+En la primera imagen, al presionar los botones que simulan los sensores B3 y B2, lo que indica la presencia de líquido en la zona respectiva, se enciende el LED verde H1.
 
 <p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/blob/c58cefc2e3523273b4298727398d2619dd12e966/media/arduino/arduino.png" alt="Imagen del Arduino Uno" width="500"/>
-</p>
+  <img src="https://github.com/lsofia20/auto-workshop-4/blob/c58cefc2e3523273b4298727398d2619dd12e966/media/arduino/led_h1.png" alt="Imagen del LED H1" width="500"/>
 
 En la segunda imagen, al presionar el primer botón que representa el sensor B3, se activa el LED amarillo H2, evidenciando la detección de líquido en esa zona.
 
@@ -28,17 +27,18 @@ En la segunda imagen, al presionar el primer botón que representa el sensor B3,
   <img src="https://github.com/lsofia20/auto-workshop-4/blob/c58cefc2e3523273b4298727398d2619dd12e966/media/arduino/led_h2.png" alt="Imagen del LED H2" width="500"/>
 </p>
 
-En la tercera imagen, al presionar los botones que simulan los sensores B3 y B2, lo que indica la presencia de líquido en la zona respectiva, se enciende el LED verde H1.
-
-<p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/blob/c58cefc2e3523273b4298727398d2619dd12e966/media/arduino/led_h1.png" alt="Imagen del LED H1" width="500"/>
-
-En la cuarta imagen, al activar los tres botones que representan la detección de líquido por los tres sensores, se enciende el LED amarillo H3.
+En la tercera imagen, al activar los tres botones que representan la detección de líquido por los tres sensores, se enciende el LED amarillo H3.
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/blob/c58cefc2e3523273b4298727398d2619dd12e966/media/arduino/led_h3.png" alt="Imagen del LED H3" width="500"/>
 
-Por último, en la quinta imagen se lleva a cabo una prueba para verificar el funcionamiento del sistema de detección de errores. Al presionar los botones B3 y B1, pero no B2, se activa el LED H5, lo cual no tendría sentido ya que no es posible detectar líquido tanto en la parte superior como en la inferior del tanque sin detectarlo en el medio. Esto sugiere un problema con la limpieza de los sensores o la necesidad de revisar el circuito en su totalidad.
+En la cuarta imagen, se puede apreciar que el LED rojo, identificado como la alerta H4, se enciende cuando ninguno de los botones simuladores de sensores está presionado, lo cual indica que el tanque se encuentra vacío.
+
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/blob/c58cefc2e3523273b4298727398d2619dd12e966/media/arduino/arduino.png" alt="Imagen del Arduino Uno" width="500"/>
+</p>
+
+Por último, en la quinta imagen se lleva a cabo una prueba para verificar el funcionamiento del sistema de detección de errores. Al presionar los botones B3 y B1, pero no B2, lo cual no tendría sentido ya que no es posible detectar líquido tanto en la parte superior como en la inferior del tanque sin detectarlo en el medio, se activa el LED H5. Esto sugiere un problema con la limpieza de los sensores o la necesidad de revisar el circuito en su totalidad.
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/blob/c58cefc2e3523273b4298727398d2619dd12e966/media/arduino/led_h5.png" alt="Imagen del LED H5" width="500"/>
