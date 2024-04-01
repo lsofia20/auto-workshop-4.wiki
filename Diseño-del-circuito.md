@@ -101,11 +101,11 @@ En este caso, las dos compuertas AND se representaron como dos líneas en parale
 Se llevo a cabo la elaboración del diagrama completo que presenta de manera detallada las uniones de todos los componentes de cada diagrama lógico que fue presentado anteriormente.
 
 <p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/blob/cfb913041dccab594754291532ae501742167fb3/media/diagramas/logico_completo.png" alt="Diagrama lógico completo" width="300"/>
+  <img src="https://github.com/lsofia20/auto-workshop-4/blob/cfb913041dccab594754291532ae501742167fb3/media/diagramas/logico_completo.png" alt="Diagrama lógico completo" width="350"/>
 </p>
 
 Además, se realizó el correspondiente diagrama Ladder, en el cual, nuevamente, se integraron todas las salidas.
 
 <p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/blob/cfb913041dccab594754291532ae501742167fb3/media/diagramas/ladder_completo.png" alt="Diagrama ladder completo" width="300"/>
+  <img src="https://github.com/lsofia20/auto-workshop-4/blob/cfb913041dccab594754291532ae501742167fb3/media/diagramas/ladder_completo.png" alt="Diagrama ladder completo" width="350"/>
 </p>
