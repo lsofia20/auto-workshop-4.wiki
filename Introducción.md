@@ -1,1 +1,1 @@
-Welcome to the auto-workshop-4 wiki!
+El propósito de esta práctica es llevar a cabo la simulación de un sistema de monitoreo del nivel de líquido en tanques. Para ello, se comenzó con la creación del circuito lógico basado en la información proporcionada. A partir de este circuito lógico, se elaboró el diagrama Ladder, el cual posteriormente se implementó en CODESYS. Finalmente, se verificó el correcto funcionamiento de la solución utilizando OPENPLC y hardware real.
