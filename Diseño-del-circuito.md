@@ -54,17 +54,42 @@ Una vez más, se utilizan contactos en serie, pero en este caso, dos de estos so
 
 ## Salida H3
 
-Dado a que en la salida H3 se requiere que todos los sensores esten activos al mismo tiempo, se usa una compuerta AND sin modificaciones en su entrada:
+Dado que en la salida H3 se requiere que todos los sensores estén activos al mismo tiempo, se utiliza una compuerta AND sin modificaciones en sus entradas, como se presenta en la siguiente imagen:
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h3.png" alt="Diagrama lógico de la salida H3" width="200"/>
 </p>
 
-En este caso, solo se requiere que los contactos abiertos esten conectadas en serie
+En este caso, solo se requiere conectar los contactos del tipo normalmente cerrados en serie.
+
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h3.png" alt="Diagrama ladder de la salida H3" width="200"/>
 </p>
 
 ## Salida H4 
 
+Dado que en la salida H3 se requiere que todos los sensores estén activos al mismo tiempo, se utiliza una compuerta AND sin modificaciones en sus entradas, como se presenta en la siguiente imagen:
+
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h4.png" alt="Diagrama lógico de la salida H4" width="200"/>
+</p>
+
+En este caso, solo se requiere conectar los contactos del tipo normalmente cerrados en serie.
+
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h4.png" alt="Diagrama ladder de la salida H4" width="200"/>
+</p>
+
 ## Salida H5
+
+Dado que en la salida H3 se requiere que todos los sensores estén activos al mismo tiempo, se utiliza una compuerta AND sin modificaciones en sus entradas, como se presenta en la siguiente imagen:
+
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h3.png" alt="Diagrama lógico de la salida H3" width="200"/>
+</p>
+
+En este caso, solo se requiere conectar los contactos del tipo normalmente cerrados en serie.
+
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h3.png" alt="Diagrama ladder de la salida H3" width="200"/>
+</p>
