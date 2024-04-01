@@ -98,4 +98,7 @@ En este caso, las dos compuertas AND se representaron como dos líneas en parale
 
 ## Diagramas del circuito
 
-Sexo
+Se llevo a cabo la elaboración del diagrama completo que presenta de manera detallada los circuitos de todas las salidas.
+
+
+Además, se realizó el correspondiente diagrama Ladder, en el cual se integraron todas las salidas.
