@@ -1,3 +1,5 @@
+<center>
+
 # Elaboración de la tabla de verdad
 
 Para la elaboración del circuito lógico, se inició generando una tabla de verdad basada en los datos proporcionados del sistema de monitoreo de tanques. Este sistema consta de tres sensores: el sensor B1 ubicado en la parte inferior del tanque; el sensor B2, situado en la mitad del tanque; y el sensor B3, posicionado en la parte superior del tanque. Además, para este sistema se tienen cinco salidas que representan el estado del tanque. 
@@ -5,6 +7,10 @@ Para la elaboración del circuito lógico, se inició generando una tabla de ver
 ![Diagrama del tanque](https://github.com/lsofia20/auto-workshop-4/blob/dbe8a8fcd519d697ff9913247c6fbc1203227536/media/diagramas/tanque.png)
 
 La salida H1 se activa cuando los sensores B1 y B2 están activos, lo cual indica que el tanque se encuentra en su nivel óptimo. Por otro lado, la salida H2 se activa únicamente cuando el sensor B1 está activo, lo cual indica que el nivel del tanque es muy bajo. La salida H3 se activa cuando los sensores B1, B2 y B3 están activos, lo cual indica que el nivel del tanque es muy alto. La salida H4 se activa cuando el tanque se encuentra vacío. Finalmente, la salida H5 se activa en caso de que se presente algún error en cualquiera de los sensores. 
+
+</center>
+
+<center>
 
 | B3 | B2 | B1 | H1 | H2 | H3 | H4 | H5 |
 |----|----|----|----|----|----|----|----|
@@ -16,5 +22,7 @@ La salida H1 se activa cuando los sensores B1 y B2 están activos, lo cual indic
 | 1  | 0  | 1  | 0  | 0  | 0  | 0  | 1  |
 | 1  | 1  | 0  | 0  | 0  | 0  | 0  | 1  |
 | 1  | 1  | 1  | 0  | 0  | 1  | 0  | 0  |
+
+</center>
 
 Posteriormente, a partir de la tabla de verdad, se empleó el programa 32x8 para simplificar cada salida utilizando el mapa de Karnaugh. Este proceso nos permitió obtener el circuito lógico correspondiente a cada salida. De este modo, a partir de los circuitos lógicos obtenidos se elaboraron los diagramas Ladder correspondientes.
