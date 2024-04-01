@@ -13,7 +13,7 @@ De este modo, se conectó el Arduino a tres botones y cinco LEDs que representan
 En las siguientes imágenes se puede observar el Arduino Uno después de cargar con éxito la compilación del programa, para así poder simular el funcionamiento del PLC en hardware real.
 
 <p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/raw/cfb913041dccab594754291532ae501742167fb3/media/arduino/arduino_2.jpg" alt="Imagen del Arduino Uno conectado a OpenPLC" width="500"/>
+  <img src="https://github.com/lsofia20/auto-workshop-4/blob/0637dff9e97348cf3ee469d0c518a5549417f127/media/arduino/arduino_2.jpg" alt="Imagen del Arduino Uno conectado a OpenPLC" width="500"/>
 
-  <img src="https://github.com/lsofia20/auto-workshop-4/raw/cfb913041dccab594754291532ae501742167fb3/media/arduino/arduino_1.jpg" alt="Imagen del Arduino Uno" width="500"/>
+  <img src="https://github.com/lsofia20/auto-workshop-4/blob/0637dff9e97348cf3ee469d0c518a5549417f127/media/arduino/arduino_1.jpg" alt="Imagen del Arduino Uno" width="500"/>
 </p>
