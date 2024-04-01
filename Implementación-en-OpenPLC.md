@@ -38,7 +38,7 @@ En la cuarta imagen, se puede apreciar que el LED rojo, identificado como la ale
   <img src="https://github.com/lsofia20/auto-workshop-4/blob/daf78cba36ad954d77c880316f50047f6988598f/media/arduino/led_h4.png" alt="Imagen del Arduino Uno" width="500"/>
 </p>
 
-Por último, en la quinta imagen se lleva a cabo una prueba para verificar el funcionamiento del sistema de detección de errores. Al presionar los botones B3 y B1, pero no B2, lo cual no tendría sentido ya que no es posible detectar líquido tanto en la parte superior como en la inferior del tanque sin detectarlo en el medio, se activa el LED H5. Esto sugiere un problema con la limpieza de los sensores o la necesidad de revisar el circuito en su totalidad.
+Por último, en la quinta imagen se realiza una prueba para verificar el funcionamiento del sistema de detección de errores. Al presionar los botones B3 y B1, pero no B2, se activa el LED H5, dado a que esta situación carece de sentido, ya que no es posible detectar líquido tanto en la parte superior como en la inferior del tanque sin detectarlo en el medio. Esto sugiere un problema con la limpieza de los sensores o la necesidad de revisar el circuito en su totalidad.
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/blob/c58cefc2e3523273b4298727398d2619dd12e966/media/arduino/led_h5.png" alt="Imagen del LED H5" width="500"/>
