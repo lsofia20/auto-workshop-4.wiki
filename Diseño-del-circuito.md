@@ -25,7 +25,9 @@ Posteriormente, a partir de la tabla de verdad, se empleó la aplicación web [3
 
 Es importante señalar que, en la mayoría de los casos, cada salida se encontraba vinculada únicamente a una combinación de las entradas. Como resultado, muchos de estos diagramas podrían reducirse al uso exclusivo de compuertas AND. Con el fin de simplificar el número de componentes, se optó por emplear compuertas AND de tres entradas.
 
-## Salida H1
+## Diagrama de cada salida
+
+### Salida H1
 Para el diagrama lógico de la salida H1, solo se necesita que los sensores B1 y B2 emitan una señal. Por lo tanto, el diagrama lógico se simplifica de la siguiente manera:
 
 <p align="center">
@@ -38,7 +40,7 @@ A continuación, dado que en el lenguaje Ladder las compuertas AND se representa
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h1.png" alt="Diagrama ladder de la salida H1" width="200"/>
 </p>
 
-## Salida H2
+### Salida H2
 
 Dado que en la salida H2 solo se necesita que B1 esté activo, es necesario que los sensores B2 y B3 estén negados. Por lo tanto, el diagrama se representaría de la siguiente manera:
 
@@ -52,7 +54,7 @@ Una vez más, se utilizan contactos en serie, pero en este caso, dos de estos so
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h2.png" alt="Diagrama ladder de la salida H2" width="200"/>
 </p>
 
-## Salida H3
+### Salida H3
 
 Dado que en la salida H3 se requiere que todos los sensores estén activos al mismo tiempo, se utiliza una compuerta AND sin modificaciones en sus entradas, como se presenta en la siguiente imagen:
 
@@ -66,7 +68,7 @@ En este caso, solo se requiere conectar los contactos del tipo normalmente abier
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h3.png" alt="Diagrama ladder de la salida H3" width="200"/>
 </p>
 
-## Salida H4 
+### Salida H4 
 
 Contrariamente al caso anterior, todos los sensores deben estar inactivos para generar la salida H4.
 
@@ -80,7 +82,7 @@ Teniendo en cuenta lo anterior, todos los contactos se deben poner del tipo norm
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h4.png" alt="Diagrama ladder de la salida H4" width="200"/>
 </p>
 
-## Salida H5
+### Salida H5
 
 Finalmente, dado que la salida H5 implica múltiples casos para generarse, donde había coincidencia de entradas activas, se utilizaron dos compuertas AND de dos entradas cada una. Las salidas de estas compuertas se conectaron a una compuerta OR, lo que resultó en el siguiente diagrama lógico:
 
@@ -93,3 +95,7 @@ En este caso, las dos compuertas AND se representaron como dos líneas en parale
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h5.png" alt="Diagrama ladder de la salida H5" width="200"/>
 </p>
+
+## Diagramas del circuito
+
+Sexo
