@@ -1,4 +1,4 @@
-# Sidebar
+# Tabla de contenido
 
 - [Introducción](#introducción)
 - [Diseño del circuito](#diseño-del-circuito)
