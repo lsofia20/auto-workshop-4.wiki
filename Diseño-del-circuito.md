@@ -32,7 +32,7 @@ Para el diagrama lógico de la salida H1, solo se necesita que los sensores B1 y
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h1.png" alt="Diagrama lógico de la salida H1" width="200"/>
 </p>
 
-A continuación, dado que en el lenguaje Ladder las compuertas AND se representan como contactos en serie, el diagrama de esta salida en Ladder se presenta de la siguiente manera:
+A continuación, dado que en el lenguaje Ladder las compuertas AND se representan como contactos en serie, el diagrama de esta salida en Ladder se presenta de la siguiente manera, con el contacto para el sensor B3 siendo del tipo normalmente cerrado:
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h1.png" alt="Diagrama ladder de la salida H1" width="200"/>
@@ -40,17 +40,30 @@ A continuación, dado que en el lenguaje Ladder las compuertas AND se representa
 
 ## Salida H2
 
-Dado a que en la salida H2 solo se requiere que B1 este activo, 
+Dado que en la salida H2 solo se necesita que B1 esté activo, es necesario que los sensores B2 y B3 estén negados. Por lo tanto, el diagrama se representaría de la siguiente manera:
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h2.png" alt="Diagrama lógico de la salida H2" width="200"/>
 </p>
+
+Una vez más, se utilizan contactos en serie, pero en este caso, dos de estos son del tipo normalmente cerrados. El diagrama quedaría de la siguiente manera:
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h2.png" alt="Diagrama ladder de la salida H2" width="200"/>
 </p>
 
 ## Salida H3
+
+Dado a que en la salida H3 se requiere que todos los sensores esten activos al mismo tiempo, se usa una compuerta AND sin modificaciones en su entrada:
+
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h3.png" alt="Diagrama lógico de la salida H3" width="200"/>
+</p>
+
+En este caso, solo se requiere que los contactos abiertos esten conectadas en serie
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h3.png" alt="Diagrama ladder de la salida H3" width="200"/>
+</p>
 
 ## Salida H4 
 
