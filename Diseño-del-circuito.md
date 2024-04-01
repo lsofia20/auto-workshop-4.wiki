@@ -82,13 +82,13 @@ Teniendo en cuenta lo anterior, todos los contactos se deben poner del tipo norm
 
 ## Salida H5
 
-Finalmente, debido a que la salida H5 es la que requeria multiples casos para generarse, se decidio 
+Finalmente, dado que la salida H5 implica múltiples casos para generarse, donde había coincidencia de entradas activas, se utilizaron dos compuertas AND de dos entradas cada una. Las salidas de estas compuertas se conectaron a una compuerta OR, lo que resultó en el siguiente diagrama lógico:
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h5.png" alt="Diagrama lógico de la salida H5" width="200"/>
 </p>
 
-En este caso, solo se requiere conectar los contactos del tipo normalmente cerrados en serie.
+En este caso, las dos compuertas AND se representaron como dos líneas en paralelo. Cada una de estas líneas tiene dos contactos: uno del tipo normalmente cerrado y otro del tipo normalmente abierto. Sus salidas están conectadas de manera que, cuando la energía fluya, solo se permitirá el paso si una de las líneas en serie lo permite.
 
 <p align="center">
   <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h5.png" alt="Diagrama ladder de la salida H5" width="200"/>
