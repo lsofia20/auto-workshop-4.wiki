@@ -13,7 +13,7 @@ De este modo, se conectó el Arduino a tres botones y cinco LEDs que representan
 Las siguientes imágenes ilustran el Arduino Uno después de haber cargado exitosamente la compilación del programa, permitiendo así la simulación del funcionamiento del PLC en hardware real.
 
 <p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/blob/235c66068e353b0398e39be85f94b1a1dbe3ef3b/media/arduino/arduino.jpg" alt="Imagen del Arduino Uno conectado a OpenPLC" width="500"/>
+  <img src="https://github.com/lsofia20/auto-workshop-4/blob/daf78cba36ad954d77c880316f50047f6988598f/media/arduino/arduino.jpg" alt="Imagen del Arduino Uno conectado a OpenPLC" width="500"/>
 </p>
 
 En la primera imagen, al presionar los botones que simulan los sensores B3 y B2, lo que indica la presencia de líquido en la zona respectiva, se enciende el LED verde H1.
