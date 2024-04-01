@@ -29,13 +29,13 @@ Es importante señalar que, en la mayoría de los casos, cada salida se encontra
 Para el diagrama lógico de la salida H1, solo se necesita que los sensores B2 y B3 emitan una señal. Por lo tanto, el diagrama lógico se simplifica de la siguiente manera:
 
 <p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h1.png" alt="Diagrama lógico de la salida H1" width="100"/>
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/logico_h1.png" alt="Diagrama lógico de la salida H1" width="200"/>
 </p>
 
 A continuación, dado que en el lenguaje Ladder las compuertas AND se representan como contactos en serie, el diagrama de esta salida en Ladder se presenta de la siguiente manera:
 
 <p align="center">
-  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h1.png" alt="Diagrama ladder de la salida H1" width="100"/>
+  <img src="https://github.com/lsofia20/auto-workshop-4/raw/c901f6dbcc45f89c3c51d2dfe6d3410033fb1b9f/media/diagramas/ladder_h1.png" alt="Diagrama ladder de la salida H1" width="200"/>
 </p>
 
 
