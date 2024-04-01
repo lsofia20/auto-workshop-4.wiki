@@ -1,1 +1,3 @@
-Welcome to the auto-workshop-4 wiki!
+En esta wiki se detallara el procedimiento seguido para la creación del Workshop 4, perteneciente al curso de Automatización y Control de Procesos. El propósito principal de este taller fue diseñar en el software **CODESYS** una interfaz hombre-máquina (HMI) para emular el proceso dado por el profesor, y posteriormente validar esta solución en **OpenPLC** mediante la utilización de hardware seleccionado por nosotros.
+
+La elaboracion de este taller estuvo a cargo de Alejandro Buelvas Garcia y Laura Sofia Nuñez Rincon.
