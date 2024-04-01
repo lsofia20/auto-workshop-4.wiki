@@ -6,6 +6,12 @@ Para simular la solución en **OpenPLC**, se comenzó implementando el diagrama 
   <img src="https://github.com/lsofia20/auto-workshop-4/blob/dbe8a8fcd519d697ff9913247c6fbc1203227536/media/openplc/OPENPLC.png" alt="Implementación en OpenPLC" width="600"/>
 </p>
 
+En este caso, se ha establecido que los tres botones que representan los sensores B3, B2 y B1 serán configurados como pines de entrada digital, asignándoles respectivamente los pines 2, 3 y 4. Por otro lado, para los LEDs que representan las alertas H1, H2, H3, H4 y H5, se requerían 5 pines de salida digital. Sin embargo, la configuración predeterminada de los pines en OpenPLC solo contemplaba 4 pines de salida digital. Por esto, fue necesario modificar la configuración asignando un pin de entrada digital para que actúe como pin de salida digital. Como resultado de esta modificación, los pines de salida respectivos quedaron definidos como 7, 8, 12, 13 y 5.
+
+<p align="center">
+  <img src="https://github.com/lsofia20/auto-workshop-4/blob/90b873758d8f6e2a17951d0a8b1fa710a9b28254/media/openplc/OpenPLC_arduino.png" alt="Imagen del cambio de pin para el Arduino Uno en OpenPLC" width="500"/>
+</p>
+
 De este modo, se conectó el Arduino a tres botones y cinco LEDs que representan las entradas y salidas del sistema. Luego, se transfirió el programa para verificar el funcionamiento de la solución.
 
 # Funcionamiento en hardware real
